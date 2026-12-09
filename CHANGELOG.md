@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.0.0](https://github.com/altertable-ai/altertable-lakehouse-go/compare/github.com/altertable-ai/altertable-lakehouse-go-v1.1.0...github.com/altertable-ai/altertable-lakehouse-go-v2.0.0) (2026-12-09)
+
+
+### ⚠ BREAKING CHANGES
+
+* **api:** align query logs and cancellation with spec v0.14.0 ([#26](https://github.com/altertable-ai/altertable-lakehouse-go/issues/26))
+
+### Features
+
+* **api:** align query logs and cancellation with spec v0.14.0 ([#26](https://github.com/altertable-ai/altertable-lakehouse-go/issues/26)) ([28825dd](https://github.com/altertable-ai/altertable-lakehouse-go/commit/28825ddf964ba35b2e6534cf7ecebd2223f6d3b5))
+
+
+### Bug Fixes
+
+* **deps:** patch moby user lookup vulnerability ([#28](https://github.com/altertable-ai/altertable-lakehouse-go/issues/28)) ([d8f6528](https://github.com/altertable-ai/altertable-lakehouse-go/commit/d8f6528bafb5b9132f9ec43cdf25dd5d1919f8f4))
+
 ## [Unreleased]
 
 ### Changed

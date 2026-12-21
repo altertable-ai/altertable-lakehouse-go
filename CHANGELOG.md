@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- Update the testcontainers dependency graph to remove the known `golang.org/x/net/html` parser advisory GO-2024-3333, preserving Go 1.22 and the direct dependency pin. Other dependency advisories remain.
+
 ### Changed
 
 - Align the spec pin with v0.14.0: decode and serialize query progress at the top level, preserve query-log thread/fingerprint/session metadata, and expose `SessionKindHTTP`.
